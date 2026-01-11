@@ -10,14 +10,6 @@ body {
   overflow-x: hidden;
 }
 
-header {
-  background-color: #ffc017;
-  border-bottom: 2px solid #191919;
-  position: sticky;
-  z-index: 999;
-  top: 0;
-}
-
 nav {
   display: flex;
   justify-content: space-between;
@@ -65,6 +57,12 @@ svg {
 
 header #svgM {
   display: none;
+}
+
+.navbar {
+  position: sticky;
+  z-index: 999;
+  top: 0;
 }
 
 h1 {
@@ -267,6 +265,76 @@ h6 {
   gap: 10px;
   padding: 1rem 0;
   color: #777;
+}
+
+/* ANIMATIONS */
+
+/* navbar: from yellow to white  */
+@keyframes navbar-animation-to-white {
+  0% {
+    background-color: #ffc017;
+  }
+
+  100% {
+    background-color: white;
+  }
+}
+
+@keyframes navbar-animation-to-yellow {
+  0% {
+    background-color: white;
+  }
+
+  100% {
+    background-color: #ffc017;
+  }
+}
+
+/* button navbar: from black to green */
+@keyframes button-navbar-animation-to-green {
+  0% {
+    background-color: black;
+  }
+
+  100% {
+    background-color: green;
+  }
+}
+
+/* button navbar: from green to black */
+@keyframes button-navbar-animation-to-black {
+  0% {
+    background-color: green;
+  }
+
+  100% {
+    background-color: black;
+  }
+}
+
+/* use these classes to create 
+the navbar animation  */
+
+/* navbar animation */
+.navbar-animate-to-white {
+  animation: navbar-animation-to-white 0.5s ease-in forwards;
+  position: fixed;
+  top: 0px;
+  width: 100%;
+}
+
+.navbar-animate-to-yellow {
+  animation: navbar-animation-to-yellow 0.5s ease-in forwards;
+}
+
+/* navbar button animation */
+
+.button-navbar-animate-to-green {
+  animation: button-navbar-animation-to-green 0.5s ease-in forwards;
+}
+
+.button-navbar-animate-to-black {
+  animation: button-navbar-animation-to-black 0.5s ease-in forwards;
 }
 
 @media screen and (min-width: 768px) {
